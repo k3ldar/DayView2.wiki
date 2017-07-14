@@ -1,4 +1,4 @@
-Welcome to the DayView2 wiki!
+### Welcome to the DayView2
 
 Based on DayView Calendar (https://calendar.codeplex.com/) which has been extended to add extra functionality including:
 
@@ -9,3 +9,11 @@ Based on DayView Calendar (https://calendar.codeplex.com/) which has been extend
 * Ability to have multiple columns for the same day (i.e. different people)
 * Couple of new Renderers
 * New properties.
+
+## Single Person View
+
+![Single person view](https://github.com/k3ldar/DayView2/blob/master/single.jpg)
+
+## Team View
+
+![Single person view](https://github.com/k3ldar/DayView2/blob/master/team.jpg)
